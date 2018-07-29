@@ -61,5 +61,5 @@ Updates / fixes:
 
 Updates / Fixes:
 
-- Detect Revit process's output messages that didn't originate from RBP code. Prepend such messages with timestamp and message marker '[ REVIT MESSAGE ]' indicating that they're messages from the Revit process itself.
+- Detect Revit process's output messages that didn't originate from RBP code. Prepend such messages with timestamp and message marker `[ REVIT MESSAGE ]` indicating that they're messages from the Revit process itself.
 
