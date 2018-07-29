@@ -41,4 +41,12 @@ Updates / Fixes:
 
 Updates / fixes:
 
-Fixes issue #8 - Adds support for common alternative Revit installation paths for Revit 2015, 2016. (e.g. Revit Architecture 2016). 
+Fixes issue #8 - Adds support for common alternative Revit installation paths for Revit 2015, 2016. (e.g. Revit Architecture 2016).
+
+### 1.2.3
+
+Updates / fixes:
+
+- Fixes issue #7 - Some Revit dialog boxes are not handled in Revit 2018
+- Fixes issue #5 - Can't see entire window contents (e.g. start button) when using Windows Display setting size > 100%
+- Captures internal Revit error stream output and logs it to the console with the prefix *[REVIT ERROR MESSAGE]*. Useful for troubleshooting Revit crashes, etc.
