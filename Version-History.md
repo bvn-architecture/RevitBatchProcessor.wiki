@@ -11,3 +11,14 @@ Fixes:
 - Adds an internal time-out (set to 10 minutes) for terminating the Revit session due to the script host failing to initialize and begin task / file processing. Of course, this will very rarely happen!
 - Fixes bug in Single Task processing mode (was broken due to a regression introduced with session progress tracking / recovery).
 - Fixes handling of Revit file paths that are too long (now correctly filters them out).
+
+### 1.2.8
+
+Updates / Fixes:
+
+- If the Revit session crashes mid-file processing, any remaining files that would have otherwise been processed in that same session are now processed in a new Revit session. Previously these files would be left unprocessed.
+- Add optional task / file time-out setting. If the time-out is reached, the Revit session is forcibly terminated and a new Revit session started for the remaining files. (This is NOT currently configurable in the UI; only configurable in the exported / imported settings file; the property name is `"processingTimeOutInMinutes"`).
+- If the Revit Dynamo module cannot be loaded, logs a more meaningful error message for the user ('There must be EXACTLY ONE VERSION of Dynamo installed!').
+- Before processing each Revit file in the Revit session, detects if the monitoring BatchRvt process has terminated and aborts the operation, showing an error message to the user.
+- Add optional parameter `clearTransmitted` to `revit_file_util.SaveAsNewCentral()` function that allows for clearing the transmitted flag when saving the new central file. Note that this is set to False by default (because it would cause an error if applied to non-transmitted Central files).
+- Improve error handling / filtering when processing the Revit file list.
