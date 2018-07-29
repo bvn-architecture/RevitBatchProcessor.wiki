@@ -22,3 +22,9 @@ Updates / Fixes:
 - Before processing each Revit file in the Revit session, detects if the monitoring BatchRvt process has terminated and aborts the operation, showing an error message to the user.
 - Add optional parameter `clearTransmitted` to `revit_file_util.SaveAsNewCentral()` function that allows for clearing the transmitted flag when saving the new central file. Note that this is set to False by default (because it would cause an error if applied to non-transmitted Central files).
 - Improve error handling / filtering when processing the Revit file list.
+
+### 1.2.6
+
+Updates / Fixes:
+
+- Fix bug in `revit_file_util.SaveAs()` function. Function did not actually save the file.
