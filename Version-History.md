@@ -68,3 +68,9 @@ Updates / Fixes:
 Updates / Fixes:
 
 - Supports Dynamo scripts as task scripts!
+
+### 1.0
+
+Updates / Fixes:
+
+- Initial stable release with installer.
