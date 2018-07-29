@@ -30,3 +30,9 @@ Updates / Fixes:
 Updates / Fixes:
 
 - Fix bug in `revit_file_util.SaveAs()` function. Function did not actually save the file.
+
+### 1.2.5
+
+Updates / Fixes:
+
+- Supports Excel file as Revit File List (if Excel is installed).
