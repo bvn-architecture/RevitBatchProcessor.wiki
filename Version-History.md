@@ -1,3 +1,5 @@
+See also: [Releases page](https://github.com/bvn-architecture/RevitBatchProcessor/releases)
+
 ### 1.3.0
 
 Updates:
