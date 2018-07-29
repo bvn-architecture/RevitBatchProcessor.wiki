@@ -36,3 +36,9 @@ Updates / Fixes:
 Updates / Fixes:
 
 - Supports Excel file as Revit File List (if Excel is installed).
+
+### 1.2.4
+
+Updates / fixes:
+
+Fixes issue #8 - Adds support for common alternative Revit installation paths for Revit 2015, 2016. (e.g. Revit Architecture 2016). 
