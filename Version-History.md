@@ -50,3 +50,9 @@ Updates / fixes:
 - Fixes issue #7 - Some Revit dialog boxes are not handled in Revit 2018
 - Fixes issue #5 - Can't see entire window contents (e.g. start button) when using Windows Display setting size > 100%
 - Captures internal Revit error stream output and logs it to the console with the prefix *[REVIT ERROR MESSAGE]*. Useful for troubleshooting Revit crashes, etc.
+
+### 1.2.2
+
+Updates / fixes:
+
+* Fix potential issue with broken relative paths in Dynamo script.
