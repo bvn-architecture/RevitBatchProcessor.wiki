@@ -1,5 +1,12 @@
 See also: [Releases page](https://github.com/bvn-architecture/RevitBatchProcessor/releases)
 
+### 1.4
+
+Updates:
+
+- Can now process **Revit 2019** files (if Revit 2019 is installed, of course!)
+- Improved Revit file version / build number detection. Can now detect very old (i.e. pre-2015) Revit files including those that come from discipline-specific versions (e.g. MEP, Structure, etc. ... these discipline-based versions were available up to Revit 2016). However, in order to process such files you would need to choose a specific version of Revit that RBP supports (Revit 2015-2019) in order to process them.
+
 ### 1.3.3
 
 Updates:
