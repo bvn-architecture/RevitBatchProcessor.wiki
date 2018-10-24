@@ -1,5 +1,23 @@
 See also: [Releases page](https://github.com/bvn-architecture/RevitBatchProcessor/releases)
 
+### 1.3.3
+
+Updates:
+- New BatchRevitDynamo.dll module provides functions that can execute batch processing tasks programmatically. By importing this module via Dynamo's Import Library mechanism, these functions can be used directly as nodes in Dynamo scripts!
+- New BatchRevitDynamo.dll module functions / nodes:
+  - `RevitBatchProcessing.RunTask()`
+  - `RevitBatchProcessing.RunSingleTask()`
+  - `RevitBatchProcessing.RunTaskAdvanced()`
+  - `RevitBatchProcessing.RunTaskFromSettingsFile()`
+  - `RevitBatchProcessing.RunTaskOnListFile()`
+
+Fixes:
+- Fix bug in handling the internal time-out waiting for the session script host to start.
+- When running in single task mode, show an error if the specified Revit version is not installed or the addin is not installed for it.
+- Handles error that can occur if attempting to create a new local file from an existing local file. Show a more helpful error message.
+- Dialog box handler correctly handles dialog boxes with win32-style buttons. Explicitly handles 'Autodesk Customer Involvement Program' dialog box. Explicitly handles 'Opening Worksets' dialog rather than use the fall-back dialog handler.
+- Tweaks to log output related to settings.
+
 ### 1.3.0
 
 Updates:
