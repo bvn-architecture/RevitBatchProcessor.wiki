@@ -1,5 +1,64 @@
 See also: [Releases page](https://github.com/bvn-architecture/RevitBatchProcessor/releases)
 
+### 1.5.1
+
+Updates:
+
+- Add support for newer JSON Dynamo workspace file format (Dynamo 2+ scripts) (Issue #34)
+- Add `--per_file_timeout` command-line option for setting the per-file processing time-out from the command-line. (Issue #33)
+
+Fixes:
+
+- Dynamo 2+ workspace files in JSON format no longer fail to execute. (Issue #32)
+
+### 1.5
+
+Updates:
+
+- Support for **Revit 2020** (Issue #31)
+
+### 1.4.7
+
+Updates:
+
+- Ignores (does not log output) 'Load Link' dialog box (as this dialog box goes away on its own after a link is temporarily upgraded)
+
+Fixes:
+
+- Fixes command-line --audit option not working (Issue #29)
+
+### 1.4.6
+
+Updates:
+- New Workset Configuration option for Central file processing (Issue #27):
+  - Close All Worksets
+  - Open All Worksets
+  - Open Last Viewed
+- Audit option (Issue #28)
+- Improved command-line --help (includes command-line examples for the above options)
+
+### 1.4.4
+
+Updates:
+- A plain-text copy of the log file is now generated when RBP processing completes. The log output (seen in the GUI / console) makes a note of the plain-text log file's path when processing is completed. It will be saved to the same log folder as the original json-based log file. (Issue #18)
+
+Fixes:
+- Fixes a bug where BatchRvtUtil fails to load if PyRevit is installed. (Issue #26)
+
+### 1.4.3
+
+Updates:
+- The Revit Batch Processor GUI now has the option to **create a new Revit file list from scratch** (so you will no longer need to construct this list by hand!) (Issue #17). You can point it to a folder path and it will scan that folder (and optionally any subfolders) for Revit project files or Revit family files, or both. Optionally it can also extract Revit file version information for the files found (this information will appear as extra columns in the resulting *.txt*-based Revit list file; these additional columns will be ignored by the Revit Batch Processor).
+
+### 1.4.1
+
+Updates:
+- New command-line argument **--help** shows basic BatchRvt.exe command-line usage. This is also shown if no arguments are provided at the command-line.
+- Non-settings-file mode for the BatchRvt.exe command-line. This allows for basic batch processing without a settings file, using new command-line arguments **--file_list**, **--task_script** and (optionally) **--revit_version**. Note that this mode operates in Detach mode when processing Central files.
+
+Fixes:
+- If the Dynamo task script has its HasRunWithoutCrash XML attribute set to False, then it is temporarily set to True so that Dynamo will still execute the script (fixes Issue #21)
+
 ### 1.4
 
 Updates:
