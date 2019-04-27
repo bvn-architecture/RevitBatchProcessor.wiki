@@ -1,8 +1,8 @@
 ***
  
- **Q)** ***Can Revit Batch Processor process cloud-based models (BIM 360 Teams / Docs)?***
+**Q)** ***Can Revit Batch Processor process cloud-based models (BIM 360 Teams / Docs)?***
  
- **A)** No, although this capability may be added in a future version.
+**A)** No, although this capability may be added in a future version.
  
 ***
 **Q)** ***My python script works in Revit Python Shell. Will it work as a task script for Revit Batch Processor?***
@@ -41,3 +41,11 @@ Output("This task script is running!")
 Note specifically that Revit Python Shell provides a global variable `__revit__` that points to the `UIApplication` instance, whereas Revit Batch Processor requires you use `revit_script_util.GetUIApplication()` to obtain this object instead.
 
 Also, instead of using python `print` statements, you must use the `Output()` function if you want the output to appear in the Revit Batch Processor output (in the GUI console and the log file).
+
+***
+
+**Q)** ***I have two versions of Dynamo for Revit installed. Which version will Revit Batch Processor use?***
+
+**A)** Revit Batch Processor won't run Dynamo task scripts if two versions of Dynamo are installed on the system. This is due to the fact that the Dynamo modules aren't loaded in Revit until a Dynamo version is selected in the UI. Unfortunately I haven't found a reliable method to automate this selection yet, so you must have EXACTLY ONE version of Dynamo installed.
+
+***
