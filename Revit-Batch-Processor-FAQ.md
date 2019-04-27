@@ -49,3 +49,7 @@ Also, instead of using python `print` statements, you must use the `Output()` fu
 **A)** Revit Batch Processor won't run Dynamo task scripts if two versions of Dynamo are installed on the system. This is due to the fact that the Dynamo modules aren't loaded in Revit until a Dynamo version is selected in the UI. Unfortunately I haven't found a reliable method to automate the version selection yet, so you must have EXACTLY ONE version of Dynamo installed.
 
 ***
+
+**Q)** ***I am seeing strange error messages starting with `[REVIT ERROR MESSAGE]` in the console output. What are they?***
+
+**A)** Revit Batch Processor reads the internal Revit error stream and logs it to the console. Such messages are either coming from Revit application itself or from other addins. More often than not these messages can be safely ignored because they are internal debug messages. However, sometimes they may indicate a serious Revit error, such as in the case where Revit crashes, so I decided to log these messages just in case.
