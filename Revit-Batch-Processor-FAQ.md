@@ -58,7 +58,7 @@ However, in the case of a Revit crash or other serious error, they can provide u
 
 ***
 
-**Q)** ***I have existing code written in C#, how can I execute this code from a task script?***
+**Q)** ***I have existing code written in C#, how can I execute this code using Revit Batch Processor?***
 
 **A)** You can execute functions in a C# DLL using a python task script!
 
