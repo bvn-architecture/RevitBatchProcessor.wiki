@@ -54,4 +54,4 @@ Also, instead of using python `print` statements, you must use the `Output()` fu
 
 **A)** Revit Batch Processor reads the internal Revit error stream and logs it to the console. Such messages are either coming from Revit application itself or from other addins. More often than not these messages can be safely ignored because they are internal debug messages.
 
-However, in the case of a Revit crash or other serious error, they can provide useful information for troubleshooting, so I chose to log these messagesin the console, just in case.
+However, in the case of a Revit crash or other serious error, they can provide useful information for troubleshooting, so it was decided to log these messages to the console, just in case.
