@@ -46,6 +46,6 @@ Also, instead of using python `print` statements, you must use the `Output()` fu
 
 **Q)** ***I have two versions of Dynamo for Revit installed. Which version will Revit Batch Processor use?***
 
-**A)** Revit Batch Processor won't run Dynamo task scripts if two versions of Dynamo are installed on the system. This is due to the fact that the Dynamo modules aren't loaded in Revit until a Dynamo version is selected in the UI. Unfortunately I haven't found a reliable method to automate this selection yet, so you must have EXACTLY ONE version of Dynamo installed.
+**A)** Revit Batch Processor won't run Dynamo task scripts if two versions of Dynamo are installed on the system. This is due to the fact that the Dynamo modules aren't loaded in Revit until a Dynamo version is selected in the UI. Unfortunately I haven't found a reliable method to automate the version selection yet, so you must have EXACTLY ONE version of Dynamo installed.
 
 ***
