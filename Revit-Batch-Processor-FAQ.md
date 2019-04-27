@@ -57,3 +57,21 @@ Also, instead of using python `print` statements, you must use the `Output()` fu
 However, in the case of a Revit crash or other serious error, they can provide useful information for troubleshooting, so it was decided to log these messages to the console, just in case.
 
 ***
+
+**Q)** ***I have existing code written in C#, how can I execute this code from a task script?***
+
+**A)** You can execute functions in a C# DLL using a python task script!
+
+When RBP runs the python task script, it adds the task script's folder path to the search paths so that if your DLL is in the same folder as your python task script you should be able to execute your functions as follows:
+
+```python
+# For example assume your DLL is called MyUtilities.dll and you have a static function called SomeClass.DoSomeWork() in namespace MyNameSpace:
+# Assume this python script exists in the same folder as MyUtilities.dll.
+clr.AddReference("MyUtilities")
+from MyNameSpace import SomeClass
+
+# Invoke your static function, passing in any parameters you need.
+SomeClass.DoSomeWork(doc)
+```
+
+***
