@@ -39,3 +39,4 @@ Output("This task script is running!")
 ```
 
 Note specifically that Revit Python Shell provides a global variable `__revit__` that points to the `UIApplication` instance, whereas Revit Batch Processor requires you use `revit_script_util.GetUIApplication()` to obtain this object instead.
+Also, instead of using python `print` statements, you must use the `Output()` function if you want the output to appear in the Revit Batch Processor output (in the GUI console and the log file).
