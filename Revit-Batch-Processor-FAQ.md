@@ -5,7 +5,7 @@
  **A)** No, although this capability may be added in a future version.
  
 ***
-**Q)** *My python script works in Revit Python Shell. Will it work as a task script for Revit Batch Processor?*
+**Q)** ***My python script works in Revit Python Shell. Will it work as a task script for Revit Batch Processor?***
 
 **A)** Yes, with some modifications. Your will need to add the following initialization code to the top of the script:
 
