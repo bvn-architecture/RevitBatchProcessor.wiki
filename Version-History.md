@@ -1,5 +1,15 @@
 See also: [Releases page](https://github.com/bvn-architecture/RevitBatchProcessor/releases)
 
+### 1.5.2
+
+Updates:
+
+- Changed the (internal) Revit session initialization time-out to 5 minutes (it was previously 10 minutes; an upper bound of 10 minutes waiting for the Revit session to initialize was a bit excessive!)
+
+Fixes:
+
+- If the Revit session terminates before ANY file processing has begun (e.g. if the initialization time-out kicks in, or if Revit crashes on startup), then DO NOT skip processing of files that would have been processed in that session. Process the files in a new Revit session. (Previously the files that would have been processed in a Revit session that terminated before initialization was completed would be skipped under this scenario.)
+
 ### 1.5.1
 
 Updates:
