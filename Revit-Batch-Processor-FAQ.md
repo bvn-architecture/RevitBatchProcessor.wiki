@@ -78,6 +78,8 @@ SomeClass.DoSomeWork(doc)
 
 **Q)** ***How do I Save or Synchronize changes to each processed file?***
 
-**A)** **_It is up to the Dynamo or Python script to take care of Saving or Synchronizing any modifications your script makes to the Revit file._** If you're using a Dynamo script you need to use a node that can perform one of these operations (there are several Dynamo packages out there with this functionality). If you're using a Python task script you can either use the Revit API functions directly, or look at using some of the Python helper functions that RBP provides by importing the module `revit_file_util` and using some of the functions defined there (e.g. `revit_file_util.SynchronizeWithCentral(...)`, `revit_file_util.Save(...)`, `revit_file_util.SaveAs(...)` etc.).
+**A)** **_It is up to the Dynamo or Python script to take care of Saving or Synchronizing any modifications your script makes to the Revit file._**
+
+If you're using a Dynamo script you need to use a node that can perform one of these operations (there are several Dynamo packages out there with this functionality). If you're using a Python task script you can either use the Revit API functions directly, or look at using some of the Python helper functions that RBP provides by importing the module `revit_file_util` and using some of the functions defined there (e.g. `revit_file_util.SynchronizeWithCentral(...)`, `revit_file_util.Save(...)`, `revit_file_util.SaveAs(...)` etc.).
 
 ***
