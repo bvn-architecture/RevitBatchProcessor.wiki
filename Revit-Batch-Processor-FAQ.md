@@ -83,3 +83,9 @@ SomeClass.DoSomeWork(doc)
 If you're using a Dynamo script you need to use a node that can perform one of these operations (there are several Dynamo packages out there with this functionality). If you're using a Python task script you can either use the Revit API functions directly, or look at using some of the Python helper functions that RBP provides by importing the module `revit_file_util` and using some of the functions defined there (e.g. `revit_file_util.SynchronizeWithCentral(...)`, `revit_file_util.Save(...)`, `revit_file_util.SaveAs(...)` etc.).
 
 ***
+
+**Q)** ***RBP says the Revit file version as `UNDETECTED` but the file is a valid Revit file. Why is this happening?***
+
+**A)** It's possible that the Revit file is opened in _another_ Revit session at the same time. Currently RBP can't extract Revit version information from a file that is already opened in a Revit session. (This may be fixed in a future release).
+
+***
