@@ -84,7 +84,7 @@ If you're using a Dynamo script you need to use a node that can perform one of t
 
 ***
 
-**Q)** ***RBP shows the Revit file version as `UNDETECTED` but the file is a valid Revit file. Why is this happening?***
+**Q)** ***RBP shows the Revit file version as `NOT DETECTED!` but the file is a valid Revit file. Why is this happening?***
 
 **A)** It's possible that the Revit file is opened in _another_ Revit session at the same time. Currently RBP can't extract Revit version information from a file that is already opened in a Revit session. _(This may be fixed in a future release)_
 
