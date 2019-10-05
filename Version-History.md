@@ -1,5 +1,18 @@
 See also: [Releases page](https://github.com/bvn-architecture/RevitBatchProcessor/releases)
 
+### 1.5.3
+
+Updates:
+
+- Adds CSV support (thanks to @RyanSchw)
+- Data from any additional columns in the Revit file list can now be accessed from the python task script using `revit_script_util.GetAssociatedData()`. This function returns a list of strings representing the cell values that were adjacent to the Revit file path currently being processed.
+- The Revit file scan now has the option to ignore Revit backup files (thanks to @vinnividivicci)
+- Support for Revit installations on D: drive (thanks to @vinnividivicci)
+
+Fixes:
+
+- Improved UI layout algorithm (thanks to @RyanSchw)
+
 ### 1.5.2
 
 Updates:
