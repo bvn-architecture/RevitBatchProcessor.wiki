@@ -2,7 +2,15 @@
  
 **Q)** ***Can Revit Batch Processor process cloud-based models (BIM 360 Teams / Docs)?***
  
-**A)** No, although this capability may be added in a future version.
+**A)** (for RBP 1.60+) Yes, with limitations.
+
+  - For BIM360 hosted models, RBP requires that the Forge Project and Model IDs (Guids) to be specified in the Revit file list. These IDs can only be obtained via Forge API which is beyond the scope of RBP. So it is left to the user to obtain these IDs for their BIM360 project models.
+  - The format for specifying a cloud model in the Revit file list is:
+    - `<Revit version> <Project Guid> <Model Guid>`
+    - Note: these three components must be separated by _space(s)_ (not tabs!).
+    - e.g. `2020 75b6464c-ba0f-4529-b049-0de9e473c2d6 0d54b8cc-3837-4df2-8c8e-0a94f4828868`
+    - RBP is not able to detect the Revit version of cloud models hence why the Revit version is specified explicitly.
+  - Special thanks to Dimitar Venkov (@dimven) for investigating ways of processing BIM360 cloud models for RBP! 
  
 ***
 **Q)** ***My python script works in Revit Python Shell. Will it work as a task script for Revit Batch Processor?***
